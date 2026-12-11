@@ -355,3 +355,200 @@ body.dark-mode .services {
         font-size: 28px;
     }
 }
+/* =================================
+   COMMANDER BUTTON
+================================= */
+
+.commander-btn {
+    display: block;
+    margin: 18px auto 0;
+    padding: 11px 30px;
+    background: var(--dark-pink);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.commander-btn:hover {
+    background: #a94267;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   ORDER MODAL
+================================= */
+
+.order-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(30, 15, 25, 0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.order-modal.active {
+    display: flex;
+}
+
+.order-box {
+    position: relative;
+    background: var(--card);
+    color: var(--text);
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: orderAppear 0.3s ease;
+}
+
+@keyframes orderAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.close-order {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    background: none;
+    border: none;
+    color: var(--dark-pink);
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.order-box h2 {
+    text-align: center;
+    color: var(--dark-pink);
+    margin-bottom: 5px;
+}
+
+.order-subtitle {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--pink);
+}
+
+/* FORM FIELDS */
+
+#order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#order-form label {
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+#order-form input,
+#order-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e7b5c5;
+    border-radius: 10px;
+    background: var(--background);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+#order-form input:focus,
+#order-form textarea:focus {
+    border-color: var(--dark-pink);
+    box-shadow: 0 0 5px rgba(189, 88, 124, 0.2);
+}
+
+#order-form textarea {
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-order,
+#finish-order {
+    margin-top: 15px;
+    padding: 13px;
+    background: var(--dark-pink);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-order:hover,
+#finish-order:hover {
+    background: #a94267;
+}
+
+/* SUCCESS MESSAGE */
+
+#order-success {
+    text-align: center;
+    padding: 20px 5px;
+}
+
+.success-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+#order-success p {
+    margin: 15px 0;
+}
+
+#order-summary {
+    background: var(--light-pink);
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#finish-order {
+    width: 100%;
+}
+
+/* HIDDEN ELEMENTS */
+
+[hidden] {
+    display: none !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .order-box {
+        padding: 35px 18px 25px;
+    }
+
+    .commander-btn {
+        width: 85%;
+    }
+}
