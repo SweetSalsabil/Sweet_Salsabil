@@ -1,0 +1,357 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #e88eaa;
+    --light-pink: #fff0f5;
+    --dark-pink: #bd587c;
+    --white: #ffffff;
+    --text: #51434a;
+    --background: #fffafd;
+    --card: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    background: var(--white);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--dark-pink);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--pink);
+}
+
+#theme-toggle {
+    border: none;
+    background: var(--light-pink);
+    padding: 10px 13px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(rgba(255, 240, 245, 0.72),
+        rgba(255, 240, 245, 0.72)),
+        url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: var(--dark-pink);
+    letter-spacing: 4px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+    color: #684452;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--dark-pink);
+}
+
+.hero-content > p:not(.welcome) {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #604d55;
+}
+
+/* BUTTONS */
+
+.main-btn {
+    display: inline-block;
+    background: var(--dark-pink);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #a94267;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+.section {
+    padding: 80px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading p {
+    color: var(--pink);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    color: var(--dark-pink);
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product-card {
+    background: var(--card);
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(190, 90, 125, 0.10);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: var(--dark-pink);
+    margin: 15px 10px 5px;
+}
+
+.product-card p {
+    padding: 0 15px;
+}
+
+/* =========================
+   SERVICES
+========================= */
+
+.services {
+    background: var(--light-pink);
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.service-card {
+    background: var(--card);
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.service-card span {
+    font-size: 40px;
+}
+
+.service-card h3 {
+    color: var(--dark-pink);
+    margin: 12px 0;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    text-align: center;
+}
+
+.contact > p {
+    margin-bottom: 25px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #684452;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+    --background: #211a20;
+    --card: #332630;
+    --text: #f8eaf0;
+    --white: #332630;
+    --light-pink: #392632;
+    --pink: #f0a4bd;
+    --dark-pink: #f0a4bd;
+}
+
+body.dark-mode .hero {
+    background:
+        linear-gradient(rgba(25, 18, 24, 0.65),
+        rgba(25, 18, 24, 0.65)),
+        url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1600")
+        center/cover no-repeat;
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .hero-content > p:not(.welcome) {
+    color: #ffffff;
+}
+
+body.dark-mode .services {
+    background: #292029;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .product-container,
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+}
